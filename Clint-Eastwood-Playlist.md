@@ -58,12 +58,18 @@ Advanced C# 01 Getting Started Introduction
      [![IMAGE ALT TEXT](http://img.youtube.com/vi/PD3sIo_GbRU/0.jpg)](http://www.youtube.com/watch?v=PD3sIo_GbRU "Advanced C#: 12 The dynamic Keyword and Late Binding " target="_blank") 
 
 
+* Advanced C#: 13 Optional Parameters 
+
+     [![IMAGE ALT TEXT](http://img.youtube.com/vi/dpoVo9sfs2A/0.jpg)](http://www.youtube.com/watch?v=dpoVo9sfs2A "Advanced C#: 13 Optional Parameters " target="_blank") 
 
 
+* Advanced C#: 14 Task Parallel Library 
 
+     [![IMAGE ALT TEXT](http://img.youtube.com/vi/gfkuD_eWM5Y/0.jpg)](http://www.youtube.com/watch?v=gfkuD_eWM5Y "Advanced C#: 14 Task Parallel Library " target="_blank") 
 
+* Advanced C#: 15 Async & Await 
 
-
+     [![IMAGE ALT TEXT](http://img.youtube.com/vi/DqjIQiZ_ql4/0.jpg)](http://www.youtube.com/watch?v=DqjIQiZ_ql4 "Advanced C#: 15 Async & Await " target="_blank") 
 
 
 
